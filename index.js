@@ -11,7 +11,7 @@ const CONSUMER_KEY = 'NnqxEsnGYfqm0a9CLyreJITlkvlBeZvPCU2OMBA8U0PDr54A';
 const CONSUMER_SECRET = '8sgAuAlWHM9jdDn4dSXllVG3pjpAHMGvJGgy0r7wvnwMYrbiUBpeZJYh1Fjc4mdq';
 const SHORTCODE = '174379';
 const PASSKEY = 'bfb279f9aa9bdbcf158e97dd71a467cd2e0c893059b10f78e6b72ada1ed2c919';
-const CALLBACK_URL = 'https://destro-backend.up.railway.app/callback';
+const CALLBACK_URL = 'https://destro-backend-production.up.railway.app/callback';
 
 // ── GET ACCESS TOKEN ──────────────────────────────────────────
 async function getAccessToken() {
